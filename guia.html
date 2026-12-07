@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGER | Guía</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800 font-sans leading-relaxed">
+
+
+  <header class="bg-green-700 text-white">
+    <div class="max-w-4xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+      <h1 class="text-2xl font-bold"><a href="index.html">AGER</a></h1>
+      <nav class="flex gap-4 text-sm">
+        <a href="index.html" class="hover:underline">Inicio</a>
+        <a href="#plantas" class="hover:underline">Plantas</a>
+        <a href="#fertilizantes" class="hover:underline">Fertilizantes caseros</a>
+        <a href="#productos" class="hover:underline">Productos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4">
+
+   
+    <section class="py-10 border-b">
+      <h2 class="text-3xl font-bold text-green-800 mb-3">Cultiva tu propio huerto en casa</h2>
+      <p class="font-semibold mb-2">Tres reglas básicas:</p>
+      <ul class="list-disc pl-6 space-y-1">
+        <li>Dales de 4 a 6 horas de sol al día.</li>
+        <li>Mete un dedo 3 cm en la tierra: si sale seco, riega.</li>
+        <li>Usa macetas con agujeros para que escurra el agua.</li>
+      </ul>
+    </section>
+
+ 
+    <section id="plantas" class="py-10 border-b">
+      <h2 class="text-2xl font-bold text-green-800 mb-4">Plantas</h2>
+
+      <div class="flex flex-wrap items-center gap-2 mb-6">
+        <span class="text-sm font-semibold">Filtrar por dificultad:</span>
+        <button data-filtro="todas" class="filtro px-3 py-1 rounded border border-green-700 text-sm bg-green-700 text-white">Todas</button>
+        <button data-filtro="muy fácil" class="filtro px-3 py-1 rounded border border-green-700 text-sm bg-white text-green-800">Muy fácil</button>
+        <button data-filtro="fácil" class="filtro px-3 py-1 rounded border border-green-700 text-sm bg-white text-green-800">Fácil</button>
+        <button data-filtro="media" class="filtro px-3 py-1 rounded border border-green-700 text-sm bg-white text-green-800">Media</button>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2">
+
+        <article class="planta border rounded p-4" data-dificultad="media">
+          <img src="https://images.pexels.com/photos/33238631/pexels-photo-33238631.jpeg" alt="Planta de jitomate" class="w-full h-40 object-cover rounded mb-3">
+          <h3 class="text-lg font-bold">Jitomate</h3>
+          <p class="text-sm text-gray-600 mb-2">Dificultad: media · Cosecha: 60 a 80 días</p>
+          <ul class="text-sm space-y-1 list-disc pl-5">
+            <li>Luz: Sol pleno (6 horas o más)</li>
+            <li>Maceta: Mínimo 35 a 40 cm de profundidad</li>
+            <li>Ponle Una vara de soporte desde el primer día.</li>
+            <li>Riega la tierra, no las hojas, para evitar hongos.</li>
+            <li>Quita los brotes que salen entre el tallo y las ramas.</li>
+          </ul>
+        </article>
+
+        <article class="planta border rounded p-4" data-dificultad="media">
+          <img src="https://images.pexels.com/photos/5655453/pexels-photo-5655453.jpeg" alt="Planta de chile" class="w-full h-40 object-cover rounded mb-3">
+          <h3 class="text-lg font-bold">Chile</h3>
+          <p class="text-sm text-gray-600 mb-2">Dificultad: media · Cosecha: 70 a 90 días</p>
+          <ul class="text-sm space-y-1 list-disc pl-5">
+            <li>Luz: Sol pleno (6 horas o más)</li>
+            <li>Maceta: Mínimo 30 cm</li>
+            <li>Siembra las semillas a 0.5 cm de profundidad.</li>
+            <li>Riega solo cuando los primeros 3 cm de tierra estén secos.</li>
+            <li>Evita el exceso de agua: la raíz se pudre.</li>
+          </ul>
+        </article>
+
+        <article class="planta border rounded p-4" data-dificultad="fácil">
+          <img src="https://images.pexels.com/photos/30893234/pexels-photo-30893234.jpeg" alt="Cilantro" class="w-full h-40 object-cover rounded mb-3">
+          <h3 class="text-lg font-bold">Cilantro</h3>
+          <p class="text-sm text-gray-600 mb-2">Dificultad: fácil · Cosecha: 40 a 50 días</p>
+          <ul class="text-sm space-y-1 list-disc pl-5">
+            <li>Luz: Sol de mañana y sombra por la tarde</li>
+            <li>Maceta: 15 a 20 cm</li>
+            <li>Parte las semillas a la mitad antes de sembrar.</li>
+            <li>No lo trasplantes, siémbralo en su maceta final.</li>
+            <li>Corta las hojas de afuera y deja el centro.</li>
+          </ul>
+        </article>
+
+        <article class="planta border rounded p-4" data-dificultad="muy fácil">
+          <img src="https://static1.squarespace.com/static/63f3e5fd4d968c376e9f4d3d/63f3e6054d968c376e9f4e34/642324e76060fd2176f0f76d/1781645609490/bunch-of-fresh-epazote-mexico-casa-jacaranda.jpg?format=1500w" alt="Manojo de epazote" class="w-full h-40 object-cover rounded mb-3">
+          <h3 class="text-lg font-bold">Epazote</h3>
+          <p class="text-sm text-gray-600 mb-2">Dificultad: muy fácil · Cosecha: 45 a 60 días</p>
+          <ul class="text-sm space-y-1 list-disc pl-5">
+            <li>Luz: Sol o semisombra</li>
+            <li>Maceta: 20 a 25 cm, solo para él</li>
+            <li>Esparce las semillas encima de la tierra sin enterrarlas.</li>
+            <li>Aguanta bien la sequía, riega poco.</li>
+            <li>Corta las puntas para que crezca más tupido.</li>
+          </ul>
+        </article>
+
+        <article class="planta border rounded p-4" data-dificultad="muy fácil">
+          <img src="https://images.pexels.com/photos/2920402/pexels-photo-2920402.jpeg" alt="Cebollines frescos" class="w-full h-40 object-cover rounded mb-3">
+          <h3 class="text-lg font-bold">Cebollín</h3>
+          <p class="text-sm text-gray-600 mb-2">Dificultad: muy fácil · Cosecha: 20 a 30 días</p>
+          <ul class="text-sm space-y-1 list-disc pl-5">
+            <li>Luz: Sol o semisombra</li>
+            <li>Maceta: 20 cm</li>
+            <li>Planta la base con raíces de un cebollín del mercado.</li>
+            <li>Mantén la tierra húmeda, sin encharcar.</li>
+            <li>Corta con tijeras dejando 3 cm para que vuelva a crecer.</li>
+          </ul>
+        </article>
+
+        <article class="planta border rounded p-4" data-dificultad="media">
+          <img src="https://images.pexels.com/photos/20180750/pexels-photo-20180750.jpeg" alt="Calabacita" class="w-full h-40 object-cover rounded mb-3">
+          <h3 class="text-lg font-bold">Calabacita</h3>
+          <p class="text-sm text-gray-600 mb-2">Dificultad: media · Cosecha: 45 a 55 días</p>
+          <ul class="text-sm space-y-1 list-disc pl-5">
+            <li>Luz: Sol pleno (6 horas o más)</li>
+            <li>Maceta: grande y ancha, de 20 litros</li>
+            <li>Deja solo una planta por maceta.</li>
+            <li>Riega bastante, directo en la tierra.</li>
+            <li>Si no hay abejas, poliniza a mano con una flor macho.</li>
+          </ul>
+        </article>
+
+        <article class="planta border rounded p-4" data-dificultad="muy fácil">
+          <img src="https://images.pexels.com/photos/34284468/pexels-photo-34284468.jpeg" alt="Hierbabuena" class="w-full h-40 object-cover rounded mb-3">
+          <h3 class="text-lg font-bold">Hierbabuena</h3>
+          <p class="text-sm text-gray-600 mb-2">Dificultad: muy fácil · Cosecha: 30 a 40 días</p>
+          <ul class="text-sm space-y-1 list-disc pl-5">
+            <li>Luz: Semisombra</li>
+            <li>Maceta: 20 cm, sola porque invade a otras plantas</li>
+            <li>Pon un tallo en agua 7 a 10 días hasta que salgan raíces.</li>
+            <li>Le gusta la tierra húmeda.</li>
+            <li>Corta las puntas antes de que salgan flores.</li>
+          </ul>
+        </article>
+
+        <article class="planta border rounded p-4" data-dificultad="fácil">
+          <img src="https://images.pexels.com/photos/13612369/pexels-photo-13612369.jpeg" alt="Frijol" class="w-full h-40 object-cover rounded mb-3">
+          <h3 class="text-lg font-bold">Frijol</h3>
+          <p class="text-sm text-gray-600 mb-2">Dificultad: fácil · Cosecha: 50 a 70 días (ejotes)</p>
+          <ul class="text-sm space-y-1 list-disc pl-5">
+            <li>Luz: Sol pleno (6 horas o más)</li>
+            <li>Maceta: Mínimo 25 a 30 cm de profundidad</li>
+            <li>Siembra 3 o 4 semillas a 3 cm de profundidad y deja solo las 2 más fuertes.</li>
+            <li>No lo trasplantes, siémbralo directo en su maceta final.</li>
+            <li>Si es de guía (trepador), ponle una vara o hilo para que suba.</li>
+            <li>Riega la tierra sin encharcar y evita mojar las hojas.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+   
+    <section id="fertilizantes" class="py-10 border-b">
+      <h2 class="text-2xl font-bold text-green-800 mb-2">Fertilizantes caseros</h2>
+      <p class="mb-6">Se hacen con cosas que ya tienes en la cocina.</p>
+
+      <div class="space-y-4">
+
+        <article class="border-l-4 border-green-600 bg-gray-50 p-4">
+          <h3 class="font-bold">Té de cáscara de plátano (potasio)</h3>
+          <p class="text-sm"><strong>Sirve para:</strong> que jitomates, chiles y calabacitas den más flores y frutos.</p>
+          <p class="text-sm"><strong>Ingredientes:</strong> 3 cáscaras de plátano maduro y 2 litros de agua.</p>
+          <p class="text-sm"><strong>Cómo se hace:</strong> hierve las cáscaras en 1 litro de agua por 15 minutos, deja enfriar, cuela y mezcla con 1 litro de agua limpia.</p>
+          <p class="text-sm"><strong>Cuándo usarlo:</strong> riega la tierra cada 15 días, solo cuando la planta ya tenga flores.</p>
+        </article>
+
+        <article class="border-l-4 border-green-600 bg-gray-50 p-4">
+          <h3 class="font-bold">Polvo de cascarón de huevo (calcio)</h3>
+          <p class="text-sm"><strong>Sirve para:</strong> Fortalecer tallos y evitar la mancha negra en la base del jitomate.</p>
+          <p class="text-sm"><strong>Ingredientes:</strong> 5 o 6 cascarones limpios y secos.</p>
+          <p class="text-sm"><strong>Cómo se hace:</strong> Lávalos, déjalos secar al sol y muélelos hasta hacerlos polvo fino.</p>
+          <p class="text-sm"><strong>Cuándo usarlo:</strong> Una cucharada alrededor del tallo, una vez al mes.</p>
+        </article>
+
+        <article class="border-l-4 border-green-600 bg-gray-50 p-4">
+          <h3 class="font-bold">Café usado y seco (nitrógeno)</h3>
+          <p class="text-sm"><strong>Sirve para:</strong> Que las hojas crezcan verdes, como en el cilantro, epazote y hierbabuena.</p>
+          <p class="text-sm"><strong>Ingredientes:</strong> Restos de café ya colado (no café nuevo).</p>
+          <p class="text-sm"><strong>Cómo se hace:</strong> Extiéndelos en un plato al sol un día para que se sequen y no salgan hongos.</p>
+          <p class="text-sm"><strong>Cuándo usarlo:</strong> Una capa muy delgada sobre la tierra cada 3 semanas.</p>
+        </article>
+
+        <article class="border-l-4 border-orange-500 bg-gray-50 p-4">
+          <h3 class="font-bold">Spray de ajo y chile (contra plagas)</h3>
+          <p class="text-sm"><strong>Sirve para:</strong> Alejar pulgones, mosquita blanca y araña roja.</p>
+          <p class="text-sm"><strong>Ingredientes:</strong> 3 dientes de ajo, 2 chiles de árbol y 1 litro de agua.</p>
+          <p class="text-sm"><strong>Cómo se hace:</strong> Licúa el ajo y el chile con 500 ml de agua, déjalo reposar 24 horas, cuélalo bien y agrega 500 ml de agua limpia.</p>
+          <p class="text-sm"><strong>Cuándo usarlo:</strong> Rocía las hojas (también por abajo) al atardecer cada 5 días si hay plaga. No lo uses con sol directo.</p>
+        </article>
+
+      </div>
+    </section>
+
+
+    <section id="productos" class="py-10">
+      <h2 class="text-2xl font-bold text-green-800 mb-2">Productos y utensilios recomendados</h2>
+      <p class="mb-6">Se consiguen en viveros, ferreterías, Home Depot, Mercado Libre o Amazon México.</p>
+
+      <h3 class="text-lg font-bold mb-2">Tierra y abonos</h3>
+      <ul class="list-disc pl-6 space-y-2 mb-6 text-sm">
+        <li><strong>Tierra preparada para macetas (Vigoro o Miracle-Gro):</strong> Evita la tierra pesada de jardín.</li>
+        <li><strong>Humus de lombriz:</strong> Abono orgánico que no quema las raíces. Un puñado cada 15 a 20 días.</li>
+        <li><strong>Perlita o fibra de coco:</strong> Mezcla 20% en la tierra para que drene mejor.</li>
+      </ul>
+
+      <h3 class="text-lg font-bold mb-2">Control de plagas</h3>
+      <ul class="list-disc pl-6 space-y-2 mb-6 text-sm">
+        <li><strong>Jabón potásico:</strong> Insecticida ecológico, se aplica al atardecer cada 5 días.</li>
+        <li><strong>Aceite de neem:</strong> De 3 a 5 ml por litro de agua tibia, ayuda a prevenir plagas y hongos.</li>
+      </ul>
+
+      <h3 class="text-lg font-bold mb-2">Herramientas, macetas y semillas</h3>
+      <ul class="list-disc pl-6 space-y-2 mb-6 text-sm">
+        <li><strong>Tijeras de podar Truper:</strong> Limpia las hojas con alcohol antes y después de usarlas.</li>
+        <li><strong>Juego de jardinería de 3 piezas Truper:</strong> palita, cultivador y bieldo de mano.</li>
+        <li><strong>Macetas de tela (geotextil) de 5 y 7 galones:</strong> Buenas para jitomate y calabacita.</li>
+        <li><strong>Atomizador Truper de 1.5 o 2 litros:</strong> Sirve para mojar las semillas sin moverlas.</li>
+        <li><strong>Sobres de semillas (Vita o Rancho Los Molinos):</strong> Revisa la fecha de caducidad.</li>
+      </ul>
+
+      <h3 class="text-lg font-bold mb-2">Opciones recicladas</h3>
+      <ul class="list-disc pl-6 space-y-2 text-sm">
+        <li><strong>Cubetas de 19 litros o garrafones:</strong> Hazles de 6 a 8 agujeros en la base.</li>
+        <li><strong>Varas de bambú o palos de escoba con hilo de algodón:</strong> Para sostener jitomates y chiles. No uses alambre.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="bg-green-700 text-white text-center text-sm py-6">
+    <p>Ager tu huerto de confianza</p>
+  </footer>
+
+  <script>
+   
+    const botones = document.querySelectorAll('.filtro');
+    const plantas = document.querySelectorAll('.planta');
+
+    botones.forEach(function (boton) {
+      boton.addEventListener('click', function () {
+        const filtro = boton.dataset.filtro;
+
+    
+        plantas.forEach(function (planta) {
+          if (filtro === 'todas' || planta.dataset.dificultad === filtro) {
+            planta.classList.remove('hidden');
+          } else {
+            planta.classList.add('hidden');
+          }
+        });
+
+     
+        botones.forEach(function (b) {
+          b.classList.remove('bg-green-700', 'text-white');
+          b.classList.add('bg-white', 'text-green-800');
+        });
+        boton.classList.remove('bg-white', 'text-green-800');
+        boton.classList.add('bg-green-700', 'text-white');
+      });
+    });
+  </script>
+
+</body>
+</html>
